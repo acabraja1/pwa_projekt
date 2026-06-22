@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 375">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10163A"/>
+      <stop offset="100%" stop-color="#100F17"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#6E8BFF" stroke-width="0.5" opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="375" fill="url(#bg)"/>
+  <rect width="600" height="375" fill="url(#grid)"/>
+  <g transform="translate(0,-15)"><polygon points="300,55 410,120 410,245 300,310 190,245 190,120" fill="none" stroke="#6E8BFF" stroke-width="10" opacity="0.85"/><polygon points="300,105 365,142 365,217 300,255 235,217 235,142" fill="#6E8BFF" opacity="0.55"/></g>
+  <rect x="0" y="300" width="600" height="75" fill="#100F17" opacity="0.78"/>
+  <rect x="0" y="300" width="600" height="3" fill="#6E8BFF"/>
+  <text x="300" y="232" text-anchor="middle" font-family="Verdana, sans-serif" font-size="27" font-weight="700" fill="#F3F1FA">Dominion: Age of</text><text x="300" y="264" text-anchor="middle" font-family="Verdana, sans-serif" font-size="27" font-weight="700" fill="#F3F1FA">Embers</text>
+  <text x="300" y="350" text-anchor="middle" font-family="Verdana, sans-serif" font-size="11" letter-spacing="2" fill="#6E8BFF">STRATEGIJA</text>
+</svg>
