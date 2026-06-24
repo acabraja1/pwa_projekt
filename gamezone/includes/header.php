@@ -1,9 +1,4 @@
 <?php
-/**
- * header.php
- * Zajedničko zaglavlje. Očekuje da je includes/config.php već učitan
- * i da je (opcionalno) postavljena varijabla $aktivna_stranica i $page_title.
- */
 $kategorije_nav = dohvati_kategorije($pdo);
 $page_title = $page_title ?? 'GameZone';
 ?>
@@ -14,7 +9,7 @@ $page_title = $page_title ?? 'GameZone';
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title><?= e($page_title) ?></title>
 <meta name="description" content="GameZone - online trgovina videoigrama. Akcija, avantura, sport, strategija i RPG naslovi uz brzu dostavu.">
-<link rel="stylesheet" href="/gamezone/css/style.css">
+<link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
 
@@ -60,5 +55,5 @@ $page_title = $page_title ?? 'GameZone';
 
 <main>
 <?php $flash = flash_render(); if ($flash): ?>
-  <div class="container" style="padding-top:24px;"><?= $flash /* već escapeano u flash_set pozivima */ ?></div>
+  <div class="container" style="padding-top:24px;"><?= $flash?></div>
 <?php endif; ?>
